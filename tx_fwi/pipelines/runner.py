@@ -18,14 +18,14 @@ from tx_fwi.components.ungaged import UngagedComponent
 # ------------------------------------------------------------------
 # DEFAULT PATHS (UNC-friendly)
 # ------------------------------------------------------------------
-DEFAULT_ROOT = Path(r"T:\CoastalScience\Data\Hydrology\fwi_master")
+DEFAULT_ROOT = Path(r"Documents/Git/FWI")
 
 DEFAULT_WATERSHED_SHP = (
-    DEFAULT_ROOT / "watersheds" / "watersheds_registry.shp"
+    DEFAULT_ROOT / "tx_fwi"/ "registry" / "watersheds" / "watersheds_registry.shp"
 )
 
 DEFAULT_UPSTREAM_JSON = (
-    DEFAULT_ROOT / "upstream_gages.json"
+    DEFAULT_ROOT / "tx_fwi"/ "registry"/ "upstream_gages.json"
 )
 
 DEFAULT_QUADS_CSV = (
